@@ -4,7 +4,7 @@
 
 - The `.scad` files are formatted with topiary 0.8.0 at a 4-space indent; `just check` checks it.
 - `just test` also renders the pin and lock halves of every interface and checks each one.
-- CI moves onto the dev-toolbox templates, adding a docs site; `just images` renders the README picture.
+- CI moves onto my shared OpenSCAD templates, adding a docs site; `just images` renders the README picture.
 
 ## v0.1.0
 
